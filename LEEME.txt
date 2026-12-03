@@ -1,0 +1,4 @@
+ÁUREO 3D VIEWER 0.1
+Descomprimir. En Windows, con Python instalado, abrir una terminal en esta carpeta y ejecutar:
+python -m http.server 8000
+Abrir http://localhost:8000 en Chrome o Edge. Requiere internet para cargar Three.js desde jsDelivr. Para móvil, publicar la carpeta completa en un alojamiento HTTPS estático (por ejemplo GitHub Pages o Netlify). No se ha publicado todavía. En Android usar Instalar aplicación; en iPhone Safari > Compartir > Añadir a pantalla de inicio. Para preparar offline, abrir dos veces con conexión y probar modo avión; la caché del navegador puede ser eliminada por el sistema. No almacenar diseños sensibles en equipos compartidos. Los archivos se guardan localmente en IndexedDB, no se sincronizan. GLB sin Draco recomendado; GLTF solo autocontenido, OBJ sin MTL, STL sin color. DXF y archivos nativos pendientes. Prototipo no probado en navegadores reales ni con archivos de cliente.
